@@ -1,8 +1,12 @@
 # InsightFlow
 
-Explore sales in plain English or Hebrew, inspect the SQL behind the answer, and follow a change in revenue down to individual product lines. Try the guided analysis without an API key, or group a private CSV entirely in your browser.
+**[Try the live demo](https://insightflow-bv95.onrender.com/) · [Read the case study](docs/case-study.md) · [Explore 600 benchmark runs](https://insightflow-bv95.onrender.com/benchmarks/)**
 
-![Regional revenue comparison](docs/workspace.png)
+Sales fell by $16,762 in Q2. Can you find the product and region that account for the drop? Start with a guided comparison, drill into the chart and inspect the SQL behind each result.
+
+InsightFlow answers sales questions in English and Hebrew. The demo uses synthetic data and opens without a sign-in or API key. You can also explore a CSV locally in your browser.
+
+[![InsightFlow workspace showing Q2 and Q1 revenue by region](docs/workspace.png)](https://insightflow-bv95.onrender.com/)
 
 ## A one-minute walkthrough
 
@@ -15,17 +19,17 @@ Explore sales in plain English or Hebrew, inspect the SQL behind the answer, and
 
 - **Next.js, React and TypeScript** render the workspace, interactive charts and conversation history. The static build includes four snapshots computed by DuckDB. Each is checked against the live calculation in tests.
 - **FastAPI and Pydantic** validate structured plans from the OpenAI Responses API. Only approved dimensions, filters and aggregates can reach the SQL compiler. DuckDB executes parameterized queries on 3,024 synthetic orders.
-- **Privacy**. Demo questions and the previous structured plan can go to OpenAI. Uploaded CSVs and their results stay in memory in the browser. Local CSV mode supports grouping, counting and summation with a 2 MB / 20,000 row cap. Use data/stores.csv as a sample. Demo history uses tab session storage and clears on a dataset switch.
+- **Privacy**. Demo questions and the previous structured plan can go to OpenAI. Uploaded CSVs and their results stay in memory in the browser. Local CSV mode supports grouping, counting and summation with a 2 MB / 20,000 row cap. Use [data/stores.csv](data/stores.csv) as a sample. Demo history uses tab session storage and clears on a dataset switch.
 - **Scope**. The dataset covers January through June 2025. Supported periods are Q1, Q2, their comparison and the first half. A clarification step lets users choose the metric when the question is ambiguous.
 
 ## Choosing a model
 
-| Model | Correct plans | Perfect questions | Median latency | Estimated cost per 1,000 |
+| Model | Correct responses | Perfect questions | Median latency | Estimated cost per 1,000 |
 |---|---:|---:|---:|---:|
 | GPT-5.4 mini | 269/300 | 87/100 | 901 ms | $0.4332 |
 | GPT-5.4 nano | 240/300 | 74/100 | 683.5 ms | $0.1172 |
 
-Mini is the default because its accuracy gain outweighed the extra cost. Each model saw the same 100 synthetic questions three times. Follow-ups used fixed reference context. Scores predate the clarification UI and measure planning on this suite. See [all calls](web/public/benchmark.csv) and [scoring](evals/publish.py). Regenerate the report locally with `python -m evals.publish`.
+I chose mini for 29 more correct responses across 300 trials, at an estimated extra $0.32 per 1,000 calls. A perfect question passed all three runs. Each model saw the same 100 synthetic questions three times. Follow-ups used fixed reference context. Scores predate the clarification UI and measure planning on this suite. See [all calls](web/public/benchmark.csv) and [scoring](evals/publish.py). Regenerate the report locally with `python -m evals.publish`.
 
 ## Local development
 
