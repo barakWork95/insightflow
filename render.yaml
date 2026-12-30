@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: insightflow-api-bv95
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: python -m uvicorn api.main:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.9"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: PUBLIC_ORIGIN
+        value: https://insightflow-bv95.onrender.com
+  - type: web
+    name: insightflow-bv95
+    runtime: static
+    rootDir: web
+    buildCommand: npm ci --include=dev && npm run build
+    staticPublishPath: ./out
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: STATIC_EXPORT
+        value: "1"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      - key: NEXT_PUBLIC_API_URL
+        fromService:
+          type: web
+          name: insightflow-api-bv95
+          envVarKey: RENDER_EXTERNAL_URL
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: X-Frame-Options
+        value: DENY

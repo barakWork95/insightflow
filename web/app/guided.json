@@ -1,0 +1,85 @@
+[
+  {
+    "rows": [
+      [
+        "North America",
+        12133900,
+        12089300
+      ],
+      [
+        "EMEA",
+        9306100,
+        7589000
+      ],
+      [
+        "APAC",
+        6256900,
+        6342400
+      ]
+    ],
+    "sql": "SELECT region,\n  sum(net_cents) FILTER (WHERE quarter(order_date) = 1) AS q1,\n  sum(net_cents) FILTER (WHERE quarter(order_date) = 2) AS q2\nFROM sales \nGROUP BY 1 ORDER BY q2 DESC, 1",
+    "params": [],
+    "unit": "USD cents"
+  },
+  {
+    "rows": [
+      [
+        "Enterprise",
+        5546100,
+        5745600
+      ],
+      [
+        "Core",
+        1078000,
+        1038800
+      ],
+      [
+        "Pro",
+        2682000,
+        804600
+      ]
+    ],
+    "sql": "SELECT product,\n  sum(net_cents) FILTER (WHERE quarter(order_date) = 1) AS q1,\n  sum(net_cents) FILTER (WHERE quarter(order_date) = 2) AS q2\nFROM sales WHERE region = ?\nGROUP BY 1 ORDER BY q2 DESC, 1",
+    "params": [
+      "EMEA"
+    ],
+    "unit": "USD cents"
+  },
+  {
+    "rows": [
+      [
+        "North America",
+        661,
+        657
+      ],
+      [
+        "EMEA",
+        539,
+        410
+      ],
+      [
+        "APAC",
+        381,
+        376
+      ]
+    ],
+    "sql": "SELECT region,\n  count(*) FILTER (WHERE quarter(order_date) = 1) AS q1,\n  count(*) FILTER (WHERE quarter(order_date) = 2) AS q2\nFROM sales \nGROUP BY 1 ORDER BY q2 DESC, 1",
+    "params": [],
+    "unit": "orders"
+  },
+  {
+    "rows": [
+      [
+        "EMEA",
+        180,
+        54
+      ]
+    ],
+    "sql": "SELECT region,\n  count(*) FILTER (WHERE quarter(order_date) = 1) AS q1,\n  count(*) FILTER (WHERE quarter(order_date) = 2) AS q2\nFROM sales WHERE region = ? AND product = ?\nGROUP BY 1 ORDER BY q2 DESC, 1",
+    "params": [
+      "EMEA",
+      "Pro"
+    ],
+    "unit": "orders"
+  }
+]

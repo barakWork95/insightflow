@@ -1,0 +1,33 @@
+.bench a{color:inherit;text-decoration:none}
+.bench a:hover{color:var(--a)}
+.bench main{max-width:1150px;margin:auto;padding:42px 30px 100px}
+.bench h1{font-size:clamp(36px,4vw,54px);margin:0 0 8px}
+.bench .bintro,.bench summary{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bench .models{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:30px 0 20px}
+.model0{--tone:#a3bdfa}.model1{--tone:#77e0c4}
+.model i{height:11px;width:11px;border-radius:50%;background:var(--tone)}
+.model .default{color:var(--tone);font-weight:550}
+.bench .score{font-size:42px;letter-spacing:-1.8px;margin:19px 0 12px}
+.bench small{letter-spacing:0}
+.bench .track{display:block;height:6px;background:#2e3639;border-radius:5px;overflow:hidden}
+.bench .track>*{display:block;background:var(--tone);height:100%;border-radius:5px}
+.bench dl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:23px 0 0}
+.bench dt{color:var(--mut);font-size:13px}
+.bench dd{margin:6px 0 0;font-size:17px}
+.bench .groups .bintro{margin-bottom:15px}
+.bench .grow{display:grid;grid-template-columns:20% 1fr 1fr;text-align:left;width:100%;gap:4%;padding:12px 0;border-top:1px solid var(--line)}
+.bench .meter{display:grid;align-items:center;grid-template-columns:38px 1fr 51px;gap:10px}
+.bench .meter span:last-child{text-align:right;font-size:14px}
+.bench details{border-bottom:1px solid var(--line);padding:17px 0}
+.bench summary{cursor:pointer;list-style:none}
+.bench summary::-webkit-details-marker{display:none}
+.bench summary:hover{color:var(--a)}
+.bench summary bdi{flex:1}
+.bench details[open] summary svg{transform:rotate(180deg)}
+.bench .method{margin:6px 0 25px}
+.bench #drill{scroll-margin:18px}
+.bench input{width:auto;accent-color:var(--a)}
+.bench p{margin:12px 0;color:#b4bfc2}
+.bench .attempt{display:grid;grid-template-columns:80px 1fr 66px;gap:12px;padding:7px 0}
+.bench .attempt small{text-align:right}
+@media(max-width:900px){.bench .models{grid-template-columns:1fr}.bench main{padding:28px 16px}.bench .card{padding:17px}.bench .grow{grid-template-columns:1fr 1fr;gap:10px}.grow>span:first-child{grid-column:span 2}.bench .meter{gap:3px;grid-template-columns:33px 1fr 38px}.bench .meter span:last-child{font-size:12px}.bench dd{font-size:14px}.bench .toolsB{flex-wrap:wrap}.bench #drill summary{gap:12px}.bench summary bdi{min-width:100%}.bench .attempt{font-size:13px;grid-template-columns:55px 1fr 58px}.bench dl{grid-template-columns:1fr 1fr}.bench .default{font-size:12px}}

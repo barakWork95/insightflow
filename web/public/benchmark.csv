@@ -1,0 +1,601 @@
+﻿id,category,question,parent,model,version,round,expected,actual,passed,ms,input,cached,output,usd
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / total / all / all,revenue / compare / total / all / all,True,1385,371,0,34,0.00043125
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / total / all / all,revenue / compare / total / all / all,True,916,371,0,34,0.00043125
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / total / all / all,revenue / compare / total / all / all,True,927,371,0,34,0.00043125
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / total / all / all,revenue / compare / total / all / all,True,1273,371,0,34,0.0001167
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / total / all / all,revenue / compare / total / all / all,True,632,371,0,34,0.0001167
+1,Basics,Compare net revenue in Q2 2025 vs Q1 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / total / all / all,revenue / compare / total / all / all,True,685,371,0,34,0.0001167
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / month / all / all,revenue / all / month / all / all,True,1574,371,0,34,0.00043125
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / month / all / all,revenue / all / month / all / all,True,920,371,0,34,0.00043125
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / month / all / all,revenue / all / month / all / all,True,781,371,0,34,0.00043125
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / month / all / all,revenue / all / month / all / all,True,1050,371,0,34,0.0001167
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / month / all / all,revenue / all / month / all / all,True,832,371,0,34,0.0001167
+2,Basics,Show monthly revenue for all products and regions in January through June 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / month / all / all,revenue / all / month / all / all,True,816,371,0,34,0.0001167
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,1418,369,0,35,0.00043425
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,985,369,0,35,0.00043425
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,966,369,0,35,0.00043425
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,937,369,0,35,0.00011755
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,632,369,0,35,0.00011755
+3,Basics,Rank all products by Q2 2025 revenue across all regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / product / all / all,revenue / Q2 / product / all / all,True,693,369,0,35,0.00011755
+4,Basics,Count all orders in the dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / all / total / all / all,orders / all / total / all / all,True,994,362,0,33,0.00042
+4,Basics,Count all orders in the dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / all / total / all / all,orders / all / total / all / all,True,801,362,0,33,0.00042
+4,Basics,Count all orders in the dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / all / total / all / all,orders / all / total / all / all,True,2485,362,0,33,0.00042
+4,Basics,Count all orders in the dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / all / total / all / all,orders / all / total / all / all,True,874,362,0,33,0.00011365000000000001
+4,Basics,Count all orders in the dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / all / total / all / all,orders / all / total / all / all,True,534,362,0,33,0.00011365000000000001
+4,Basics,Count all orders in the dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / all / total / all / all,orders / all / total / all / all,True,664,362,0,33,0.00011365000000000001
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,872,366,0,36,0.0004365
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,973,366,0,36,0.0004365
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,951,366,0,36,0.0004365
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,2519,366,0,36,0.0001182
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,909,366,0,36,0.0001182
+5,Basics,What was average order value in the first quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q1 / total / all / all,average_order_value / Q1 / total / all / all,True,844,366,0,36,0.0001182
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / region / all / all,revenue / all / region / all / all,True,896,365,0,34,0.00042675
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / region / all / all,revenue / all / region / all / all,True,858,365,0,34,0.00042675
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / region / all / all,revenue / all / region / all / all,True,843,365,0,34,0.00042675
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / region / all / all,revenue / all / region / all / all,True,511,365,0,34,0.0001155
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / region / all / all,revenue / all / region / all / all,True,707,365,0,34,0.0001155
+6,Basics,Show sales revenue across regions for the full dataset.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / region / all / all,revenue / all / region / all / all,True,543,365,0,34,0.0001155
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,772,367,0,34,0.00042825
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,948,367,0,34,0.00042825
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,832,367,0,34,0.00042825
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,650,367,0,34,0.00011590000000000001
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,787,367,0,34,0.00011590000000000001
+7,Basics,Show how many orders we had each month in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / month / all / all,orders / Q2 / month / all / all,True,534,367,0,34,0.00011590000000000001
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,904,367,0,35,0.00043275
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,952,367,0,35,0.00043275
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,654,367,0,35,0.00043275
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,520,367,0,35,0.00011715
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,796,367,0,35,0.00011715
+8,Basics,Compare Q2 with Q1 average order value by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / compare / product / all / all,average_order_value / compare / product / all / all,True,565,367,0,35,0.00011715
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,705,363,0,34,0.00042525
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,777,363,0,34,0.00042525
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,975,363,0,34,0.00042525
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,686,363,0,34,0.0001151
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,570,363,0,34,0.0001151
+9,Basics,Break down Q1 orders by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,704,363,0,34,0.0001151
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / total / all / all,revenue / Q2 / total / all / all,True,748,372,0,35,0.0004365
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / total / all / all,revenue / Q2 / total / all / all,True,736,372,0,35,0.0004365
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / total / all / all,revenue / Q2 / total / all / all,True,948,372,0,35,0.0004365
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / total / all / all,revenue / Q2 / total / all / all,True,796,372,0,35,0.00011815000000000001
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / total / all / all,revenue / all / total / all / all,False,755,372,0,34,0.00011690000000000001
+10,Basics,How much net revenue did we generate from April through June 2025 combined?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / total / all / all,revenue / Q2 / total / all / all,True,645,372,0,35,0.00011815000000000001
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,1041,366,0,35,0.000432
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,894,366,0,35,0.000432
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,830,366,0,35,0.000432
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,978,366,0,35,0.00011695
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,681,366,0,35,0.00011695
+11,Basics,Display average order value by region over the first half.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / all / region / all / all,average_order_value / all / region / all / all,True,748,366,0,35,0.00011695
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / region / all / all,orders / compare / region / all / all,True,715,364,0,33,0.0004215
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / region / all / all,orders / compare / region / all / all,True,2704,364,0,33,0.0004215
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / region / all / all,orders / compare / region / all / all,True,1051,364,0,33,0.0004215
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / region / all / all,orders / compare / region / all / all,True,745,364,0,33,0.00011405
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / region / all / all,orders / compare / region / all / all,True,748,364,0,33,0.00011405
+12,Basics,Compare order volumes across regions quarter over quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / region / all / all,orders / compare / region / all / all,True,662,364,0,33,0.00011405
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / month / all / all,revenue / Q1 / month / all / all,True,867,369,0,35,0.00043425
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / month / all / all,revenue / all / month / all / all,False,999,369,0,34,0.00042975
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / month / all / all,revenue / all / month / all / all,False,738,369,0,34,0.00042975
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / month / all / all,revenue / all / month / all / all,False,819,369,0,34,0.0001163
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / month / all / all,revenue / all / month / all / all,False,531,369,0,34,0.0001163
+13,Basics,Give me the monthly revenue trend for January through March 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / month / all / all,revenue / all / month / all / all,False,668,369,0,34,0.0001163
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,915,365,0,34,0.00042675
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,867,365,0,34,0.00042675
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,714,365,0,34,0.00042675
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,549,365,0,34,0.0001155
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,672,365,0,34,0.0001155
+14,Basics,Rank regions by total orders in the second quarter.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / region / all / all,orders / Q2 / region / all / all,True,600,365,0,34,0.0001155
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / all / product / all / all,average_order_value / all / product / all / all,True,977,368,0,35,0.0004335
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / all / product / all / all,average_order_value / all / product / all / all,True,799,368,0,35,0.0004335
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / all / product / all / all,average_order_value / all / product / all / all,True,739,368,0,35,0.0004335
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / all / product / all / all,clarify,False,536,368,0,36,0.00011860000000000001
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / all / product / all / all,clarify,False,749,368,0,36,0.00011860000000000001
+15,Basics,"For each product, what was the mean amount per order?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / all / product / all / all,clarify,False,653,368,0,36,0.00011860000000000001
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,865,367,0,36,0.00043725
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,938,367,0,36,0.00043725
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,850,367,0,36,0.00043725
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,559,367,0,36,0.0001184
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,787,367,0,36,0.0001184
+16,Multiple filters,What was Q2 revenue from Pro in EMEA?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / total / EMEA / Pro,revenue / Q2 / total / EMEA / Pro,True,939,367,0,36,0.0001184
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,925,366,0,35,0.000432
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,961,366,0,35,0.000432
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,943,366,0,35,0.000432
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,574,366,0,35,0.00011695
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,717,366,0,35,0.00011695
+17,Multiple filters,Count orders for Core in North America for Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q1 / total / North America / Core,orders / Q1 / total / North America / Core,True,1027,366,0,35,0.00011695
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,822,371,0,36,0.00044025
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,885,371,0,36,0.00044025
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,914,371,0,36,0.00044025
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,772,371,0,36,0.0001192
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,724,371,0,36,0.0001192
+18,Multiple filters,For Enterprise in APAC compare average order value in Q2 against Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / compare / total / APAC / Enterprise,average_order_value / compare / total / APAC / Enterprise,True,729,371,0,36,0.0001192
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,1046,368,0,35,0.0004335
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,714,368,0,35,0.0004335
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,1099,368,0,35,0.0004335
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,771,368,0,35,0.00011735
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,641,368,0,35,0.00011735
+19,Multiple filters,"Monthly net revenue for North American Pro sales, all six months.",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / month / North America / Pro,revenue / all / month / North America / Pro,True,639,368,0,35,0.00011735
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,923,368,0,40,0.000456
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,757,368,0,40,0.000456
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,854,368,0,34,0.000429
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,561,368,0,34,0.0001161
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,618,368,0,34,0.0001161
+20,Multiple filters,Compare order counts for Pro in EMEA in the same quarters.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,830,368,0,34,0.0001161
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,869,367,0,37,0.00044175
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,1011,367,0,37,0.00044175
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,964,367,0,37,0.00044175
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,1270,367,0,37,0.00011965000000000001
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,866,367,0,37,0.00011965000000000001
+21,Multiple filters,Monthly average order value for APAC Core in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q2 / month / APAC / Core,average_order_value / Q2 / month / APAC / Core,True,749,367,0,37,0.00011965000000000001
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,977,370,0,35,0.000435
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,1024,370,0,35,0.000435
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,1032,370,0,35,0.000435
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,658,370,0,35,0.00011775
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,552,370,0,35,0.00011775
+22,Multiple filters,Split EMEA's revenue comparison between Q1 and Q2 by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,835,370,0,35,0.00011775
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,811,364,0,34,0.000426
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,981,364,0,34,0.000426
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,902,364,0,34,0.000426
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,652,364,0,34,0.0001153
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,1038,364,0,34,0.0001153
+23,Multiple filters,Break down first quarter Enterprise orders across regions.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q1 / region / all / Enterprise,orders / Q1 / region / all / Enterprise,True,942,364,0,34,0.0001153
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,1157,367,0,36,0.00043725
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,942,367,0,36,0.00043725
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,1053,367,0,36,0.00043725
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,728,367,0,36,0.0001184
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,617,367,0,36,0.0001184
+24,Multiple filters,Sum Pro revenues in APAC for Jan to Mar combined.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / total / APAC / Pro,revenue / Q1 / total / APAC / Pro,True,632,367,0,36,0.0001184
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / total / EMEA / Enterprise,orders / Q2 / total / EMEA / Enterprise,True,1229,369,0,35,0.00043425
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / total / EMEA / Enterprise,orders / Q2 / total / EMEA / Enterprise,True,749,369,0,35,0.00043425
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / total / EMEA / Enterprise,orders / Q2 / total / EMEA / Enterprise,True,896,369,0,35,0.00043425
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / total / EMEA / Enterprise,orders / Q2 / total / EMEA / Enterprise,True,787,369,0,35,0.00011755
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / total / EMEA / Enterprise,orders / all / total / EMEA / Enterprise,False,615,369,0,34,0.0001163
+25,Multiple filters,How many EMEA Enterprise orders came in during April through June?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / total / EMEA / Enterprise,orders / Q2 / total / EMEA / Enterprise,True,699,369,0,35,0.00011755
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / all / total / North America / Enterprise,average_order_value / all / month / North America / Enterprise,False,917,368,0,36,0.000438
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / all / total / North America / Enterprise,average_order_value / all / month / North America / Enterprise,False,1030,368,0,36,0.000438
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / all / total / North America / Enterprise,average_order_value / all / month / North America / Enterprise,False,831,368,0,36,0.000438
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / all / total / North America / Enterprise,average_order_value / all / total / North America / Enterprise,True,546,368,0,36,0.00011860000000000001
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / all / total / North America / Enterprise,average_order_value / all / total / North America / Enterprise,True,616,368,0,36,0.00011860000000000001
+26,Multiple filters,Mean order value for Enterprise in North America over all months?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / all / total / North America / Enterprise,average_order_value / all / total / North America / Enterprise,True,712,368,0,36,0.00011860000000000001
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / total / North America / Core,revenue / compare / total / North America / Core,True,934,368,0,35,0.0004335
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / total / North America / Core,revenue / compare / total / North America / Core,True,843,368,0,35,0.0004335
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / total / North America / Core,revenue / compare / total / North America / Core,True,855,368,0,35,0.0004335
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / total / North America / Core,revenue / compare / product / North America / Core,False,759,368,0,35,0.00011735
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / total / North America / Core,revenue / compare / total / North America / Core,True,575,368,0,35,0.00011735
+27,Multiple filters,Compare Core revenue in North America between Q2 and Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / total / North America / Core,revenue / compare / product / North America / Core,False,609,368,0,35,0.00011735
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,846,364,0,35,0.0004305
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,820,364,0,35,0.0004305
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,874,364,0,35,0.0004305
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,751,364,0,35,0.00011655
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,732,364,0,35,0.00011655
+28,Multiple filters,Rank regions by Core revenue in Q2.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / region / all / Core,revenue / Q2 / region / all / Core,True,740,364,0,35,0.00011655
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / all / product / APAC / all,unsupported,False,2768,370,0,33,0.000426
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / all / product / APAC / all,orders / all / product / APAC / all,True,1132,370,0,34,0.0004305
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / all / product / APAC / all,orders / all / product / APAC / all,True,871,370,0,34,0.0004305
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / all / product / APAC / all,orders / all / product / APAC / all,True,528,370,0,34,0.0001165
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / all / product / APAC / all,orders / all / product / APAC / all,True,745,370,0,34,0.0001165
+29,Multiple filters,How many orders were placed per product in APAC in H1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / all / product / APAC / all,orders / all / product / APAC / all,True,2555,370,0,34,0.0001165
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,984,370,0,37,0.000444
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,752,370,0,37,0.000444
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,883,370,0,37,0.000444
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,706,370,0,37,0.00012025
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,644,370,0,37,0.00012025
+30,Multiple filters,Break down EMEA average order size in dollars by product during Q1.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q1 / product / EMEA / all,average_order_value / Q1 / product / EMEA / all,True,621,370,0,37,0.00012025
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / region / all / all,revenue / compare / region / all / all,True,1034,385,0,34,0.00044175
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / region / all / all,revenue / compare / region / all / all,True,789,385,0,34,0.00044175
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / region / all / all,revenue / compare / region / all / all,True,1020,385,0,34,0.00044175
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / region / all / all,revenue / compare / region / all / all,True,613,385,0,34,0.0001195
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / region / all / all,revenue / compare / region / all / all,True,701,385,0,34,0.0001195
+31,Follow-ups,Break that comparison down by region.,1,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / region / all / all,revenue / compare / region / all / all,True,825,385,0,34,0.0001195
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,1006,390,0,35,0.00045
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,673,390,0,35,0.00045
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,921,390,0,35,0.00045
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,611,390,0,35,0.00012175
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / product / EMEA / all,revenue / compare / product / EMEA / all,True,640,390,0,35,0.00012175
+32,Follow-ups,"For EMEA only, split the same comparison by product.",31,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / product / EMEA / all,unsupported,False,680,390,0,35,0.00012175
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,1074,399,0,34,0.00045225
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,873,399,0,40,0.00047925
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,878,399,0,34,0.00045225
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,620,399,0,34,0.00012230000000000002
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,668,399,0,34,0.00012230000000000002
+33,Follow-ups,"Compare order counts for Pro in EMEA in those same quarters, as a single total per quarter.",32,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / total / EMEA / Pro,orders / compare / total / EMEA / Pro,True,687,399,0,34,0.00012230000000000002
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,743,385,0,34,0.00044175
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,745,385,0,34,0.00044175
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,947,385,0,34,0.00044175
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,640,385,0,34,0.0001195
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,556,385,0,34,0.0001195
+34,Follow-ups,Same thing for APAC instead.,33,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / total / APAC / Pro,orders / compare / total / APAC / Pro,True,709,385,0,34,0.0001195
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,838,388,0,35,0.0004485
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,858,388,0,35,0.0004485
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,944,388,0,35,0.0004485
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,726,388,0,35,0.00012135000000000001
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,647,388,0,35,0.00012135000000000001
+35,Follow-ups,"Switch the metric to revenue, keep everything else.",34,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / total / APAC / Pro,revenue / compare / total / APAC / Pro,True,2556,388,0,35,0.00012135000000000001
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,875,386,0,34,0.0004425
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,774,386,0,34,0.0004425
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,1008,386,0,34,0.0004425
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,661,386,0,34,0.00011970000000000001
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,896,386,0,34,0.00011970000000000001
+36,Follow-ups,Show that count month by month.,25,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / month / EMEA / Enterprise,orders / all / month / EMEA / Enterprise,False,689,386,0,34,0.00011970000000000001
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,854,385,0,35,0.00044625
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,755,385,0,35,0.00044625
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,828,385,0,35,0.00044625
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,718,385,0,35,0.00012075
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,663,385,0,35,0.00012075
+37,Follow-ups,Now switch Enterprise to Core.,36,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / month / EMEA / Core,orders / Q2 / month / EMEA / Core,True,561,385,0,35,0.00012075
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,830,386,0,35,0.000447
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,914,386,0,35,0.000447
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,858,386,0,35,0.000447
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,609,386,0,35,0.00012095
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,697,386,0,35,0.00012095
+38,Follow-ups,And for the preceding quarter?,37,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q1 / month / EMEA / Core,orders / Q1 / month / EMEA / Core,True,663,386,0,35,0.00012095
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / month / EMEA / Core,revenue / Q1 / month / EMEA / Core,True,762,390,0,36,0.0004545
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / month / EMEA / Core,revenue / Q1 / month / EMEA / Core,True,1005,390,0,36,0.0004545
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / month / EMEA / Core,revenue / Q1 / month / EMEA / Core,True,1049,390,0,36,0.0004545
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / month / EMEA / Core,revenue / Q1 / month / EMEA / Core,True,672,390,0,36,0.000123
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / month / EMEA / Core,unsupported,False,650,390,0,36,0.000123
+39,Follow-ups,Same breakdown in dollars of net revenue instead of orders.,38,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / month / EMEA / Core,revenue / Q1 / month / EMEA / Core,True,632,390,0,36,0.000123
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / month / EMEA / all,revenue / Q1 / month / EMEA / all,True,1408,391,0,36,0.00045525
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / month / EMEA / all,revenue / Q1 / month / EMEA / all,True,931,391,0,36,0.00045525
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / month / EMEA / all,clarify,False,1039,391,0,35,0.00045075
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / month / EMEA / all,revenue / Q1 / month / EMEA / all,True,557,391,0,36,0.0001232
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / month / EMEA / all,revenue / Q1 / month / EMEA / all,True,707,391,0,36,0.0001232
+40,Follow-ups,Include every product but keep the region and time range.,39,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / month / EMEA / all,revenue / Q1 / month / EMEA / all,True,642,391,0,36,0.0001232
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,1192,387,0,36,0.00045225
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,889,387,0,36,0.00045225
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,851,387,0,42,0.00047925
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,669,387,0,36,0.0001224
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,698,387,0,36,0.0001224
+41,Follow-ups,How about Q2 instead?,5,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q2 / total / all / all,average_order_value / Q2 / total / all / all,True,712,387,0,36,0.0001224
+42,Follow-ups,Split that by region.,41,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,2788,385,0,36,0.00045075
+42,Follow-ups,Split that by region.,41,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,752,385,0,36,0.00045075
+42,Follow-ups,Split that by region.,41,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,865,385,0,36,0.00045075
+42,Follow-ups,Split that by region.,41,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,560,385,0,36,0.000122
+42,Follow-ups,Split that by region.,41,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,556,385,0,36,0.000122
+42,Follow-ups,Split that by region.,41,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,680,385,0,36,0.000122
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,857,386,0,36,0.0004515
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,800,386,0,36,0.0004515
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,1021,386,0,36,0.0004515
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,816,386,0,36,0.00012220000000000002
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,706,386,0,36,0.00012220000000000002
+43,Follow-ups,Only include Pro this time.,42,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q2 / region / all / Pro,average_order_value / Q2 / region / all / Pro,True,2543,386,0,36,0.00012220000000000002
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,827,387,0,34,0.00044325
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,1112,387,0,34,0.00044325
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,861,387,0,34,0.00044325
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,751,387,0,34,0.0001199
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,552,387,0,34,0.0001199
+44,Follow-ups,Keep those filters but count orders.,43,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / region / all / Pro,orders / Q2 / region / all / Pro,True,671,387,0,34,0.0001199
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,970,387,0,33,0.00043875
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,893,387,0,33,0.00043875
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,709,387,0,33,0.00043875
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,615,387,0,33,0.00011865000000000001
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,592,387,0,33,0.00011865000000000001
+45,Follow-ups,Compare those counts with Q1 by region.,44,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / region / all / Pro,orders / compare / region / all / Pro,True,533,387,0,33,0.00011865000000000001
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / total / all / all,revenue / all / total / all / all,True,721,366,0,34,0.0004275
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / total / all / all,revenue / all / total / all / all,True,738,366,0,34,0.0004275
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / total / all / all,revenue / all / total / all / all,True,887,366,0,34,0.0004275
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / total / all / all,revenue / all / total / all / all,True,704,366,0,34,0.00011570000000000001
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / total / all / all,revenue / all / total / all / all,True,707,366,0,34,0.00011570000000000001
+46,Hebrew,מה סך ההכנסות בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / total / all / all,revenue / all / total / all / all,True,697,366,0,34,0.00011570000000000001
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,772,369,0,34,0.00042975
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,1216,369,0,34,0.00042975
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,915,369,0,34,0.00042975
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,571,369,0,34,0.0001163
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,789,369,0,34,0.0001163
+47,Hebrew,כמה הזמנות היו ברבעון השני של 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / total / all / all,orders / Q2 / total / all / all,True,696,369,0,34,0.0001163
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / region / all / all,revenue / compare / region / all / all,True,744,372,0,34,0.000432
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / region / all / all,revenue / compare / region / all / all,True,1292,372,0,34,0.000432
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / region / all / all,revenue / compare / region / all / all,True,894,372,0,34,0.000432
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / region / all / all,revenue / compare / region / all / all,True,900,372,0,34,0.00011690000000000001
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / region / all / all,revenue / compare / region / all / all,True,560,372,0,34,0.00011690000000000001
+48,Hebrew,השווה את ההכנסות בין הרבעון הראשון לשני לפי אזור.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / region / all / all,revenue / compare / region / all / all,True,687,372,0,34,0.00011690000000000001
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q1 / product / all / all,average_order_value / Q1 / product / all / all,True,1289,373,0,36,0.00044175
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q1 / product / all / all,average_order_value / Q1 / product / all / all,True,963,373,0,36,0.00044175
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q1 / product / all / all,average_order_value / Q1 / product / all / all,True,706,373,0,36,0.00044175
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q1 / product / all / all,clarify,False,689,373,0,37,0.00012085000000000001
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q1 / product / all / all,clarify,False,634,373,0,37,0.00012085000000000001
+49,Hebrew,מה שווי ההזמנה הממוצע לכל מוצר ברבעון הראשון?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q1 / product / all / all,clarify,False,664,373,0,37,0.00012085000000000001
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,1212,375,0,35,0.00043875
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,1882,375,0,35,0.00043875
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,680,375,0,35,0.00043875
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,613,375,0,35,0.00011875
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,672,375,0,35,0.00011875
+50,Hebrew,הצג את מגמת ההכנסות החודשית באזור EMEA לאורך כל התקופה.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / month / EMEA / all,revenue / all / month / EMEA / all,True,711,375,0,35,0.00011875
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,1076,369,0,40,0.00045675
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,812,369,0,34,0.00042975
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,772,369,0,34,0.00042975
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,738,369,0,34,0.0001163
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,610,369,0,34,0.0001163
+51,Hebrew,כמה הזמנות של Pro היו באזור APAC בכל התקופה?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / all / total / APAC / Pro,orders / all / total / APAC / Pro,True,631,369,0,34,0.0001163
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,1341,372,0,35,0.0004365
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,899,372,0,35,0.0004365
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,780,372,0,35,0.0004365
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,562,372,0,35,0.00011815000000000001
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,543,372,0,35,0.00011815000000000001
+52,Hebrew,דרג את האזורים לפי הכנסות ממוצר Enterprise ברבעון השני.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / region / all / Enterprise,revenue / Q2 / region / all / Enterprise,True,678,372,0,35,0.00011815000000000001
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / product / all / all,orders / compare / product / all / all,True,1032,369,0,33,0.00042525
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / product / all / all,orders / compare / product / all / all,True,968,369,0,33,0.00042525
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / product / all / all,orders / compare / product / all / all,True,709,369,0,33,0.00042525
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / product / all / all,orders / compare / product / all / all,True,704,369,0,33,0.00011504999999999999
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / product / all / all,orders / compare / product / all / all,True,717,369,0,33,0.00011504999999999999
+53,Hebrew,השווה בין הרבעונים את מספר ההזמנות לכל מוצר.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / product / all / all,orders / compare / product / all / all,True,600,369,0,33,0.00011504999999999999
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,1208,376,0,36,0.000444
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,887,376,0,36,0.000444
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,830,376,0,36,0.000444
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,660,376,0,36,0.00012020000000000001
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,709,376,0,36,0.00012020000000000001
+54,Hebrew,מה היו ההכנסות בצפון אמריקה מינואר עד מרץ 2025 ביחד?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / total / North America / all,revenue / Q1 / total / North America / all,True,883,376,0,36,0.00012020000000000001
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / all / total / EMEA / Core,average_order_value / all / total / EMEA / Core,True,718,372,0,36,0.000441
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / all / total / EMEA / Core,average_order_value / all / total / EMEA / Core,True,983,372,0,36,0.000441
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / all / total / EMEA / Core,average_order_value / all / total / EMEA / Core,True,852,372,0,36,0.000441
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / all / total / EMEA / Core,average_order_value / all / total / EMEA / Core,True,802,372,0,36,0.0001194
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / all / total / EMEA / Core,average_order_value / all / total / EMEA / Core,True,719,372,0,36,0.0001194
+55,Hebrew,חשב את הסכום הממוצע להזמנה של Core באזור EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / all / total / EMEA / Core,average_order_value / all / product / EMEA / Core,False,687,372,0,36,0.0001194
+56,Informal,q2 rev by region pls,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,1046,362,0,35,0.000429
+56,Informal,q2 rev by region pls,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,852,362,0,35,0.000429
+56,Informal,q2 rev by region pls,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,1064,362,0,35,0.000429
+56,Informal,q2 rev by region pls,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,682,362,0,35,0.00011615
+56,Informal,q2 rev by region pls,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,572,362,0,35,0.00011615
+56,Informal,q2 rev by region pls,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q2 / region / all / all,revenue / Q2 / region / all / all,True,591,362,0,35,0.00011615
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,1314,367,0,34,0.00042825
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,798,367,0,34,0.00042825
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,956,367,0,34,0.00042825
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,623,367,0,34,0.00011590000000000001
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,928,367,0,34,0.00011590000000000001
+57,Informal,how many ordrs per prod in q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q1 / product / all / all,orders / Q1 / product / all / all,True,699,367,0,34,0.00011590000000000001
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / compare / total / all / all,revenue / compare / total / all / all,True,878,366,0,34,0.0004275
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / compare / total / all / all,revenue / compare / total / all / all,True,840,366,0,34,0.0004275
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / compare / total / all / all,revenue / compare / total / all / all,True,956,366,0,34,0.0004275
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / compare / total / all / all,revenue / compare / total / all / all,True,609,366,0,34,0.00011570000000000001
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / compare / total / all / all,revenue / compare / total / all / all,True,767,366,0,34,0.00011570000000000001
+58,Informal,"q2 vs q1 net rev, overall?",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / compare / total / all / all,revenue / compare / total / all / all,True,776,366,0,34,0.00011570000000000001
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,897,365,0,35,0.00043125
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,963,365,0,35,0.00043125
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,1210,365,0,35,0.00043125
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,721,365,0,35,0.00011675
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,602,365,0,35,0.00011675
+59,Informal,whats our aov for the whole dataset,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / all / total / all / all,average_order_value / all / total / all / all,True,624,365,0,35,0.00011675
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / month / all / all,revenue / all / month / all / all,True,1000,363,0,34,0.00042525
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / month / all / all,revenue / all / month / all / all,True,824,363,0,34,0.00042525
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / month / all / all,revenue / all / month / all / all,True,855,363,0,34,0.00042525
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / month / all / all,revenue / all / month / all / all,True,677,363,0,34,0.0001151
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / month / all / all,revenue / all / month / all / all,True,597,363,0,34,0.0001151
+60,Informal,monthly rev jan thru jun plz,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / month / all / all,revenue / all / month / all / all,True,1132,363,0,34,0.0001151
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / Q2 / total / APAC / all,clarify,False,772,364,0,36,0.000435
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / Q2 / total / APAC / all,orders / Q2 / total / APAC / all,True,1094,364,0,35,0.0004305
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / Q2 / total / APAC / all,unsupported,False,2439,364,0,34,0.000426
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / Q2 / total / APAC / all,orders / Q2 / total / APAC / all,True,766,364,0,35,0.00011655
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / Q2 / total / APAC / all,orders / Q2 / total / APAC / all,True,811,364,0,35,0.00011655
+61,Informal,"apac order cnt, second qtr",,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / Q2 / total / APAC / all,orders / Q2 / total / APAC / all,True,540,364,0,35,0.00011655
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,968,366,0,35,0.000432
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,717,366,0,35,0.000432
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,896,366,0,35,0.000432
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,879,366,0,35,0.00011695
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,538,366,0,35,0.00011695
+62,Informal,revnue by product for Q1 '25,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / Q1 / product / all / all,revenue / Q1 / product / all / all,True,588,366,0,35,0.00011695
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,orders / compare / total / North America / all,orders / compare / total / North America / all,True,922,367,0,34,0.00042825
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,orders / compare / total / North America / all,orders / compare / total / North America / all,True,2689,367,0,34,0.00042825
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,orders / compare / total / North America / all,orders / compare / total / North America / all,True,891,367,0,34,0.00042825
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,orders / compare / total / North America / all,orders / compare / total / North America / all,True,608,367,0,34,0.00011590000000000001
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,orders / compare / total / North America / all,orders / compare / total / North America / all,True,592,367,0,34,0.00011590000000000001
+63,Informal,compare north america orders q2 v q1 thx,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,orders / compare / total / North America / all,orders / compare / total / North America / all,True,773,367,0,34,0.00011590000000000001
+64,Informal,avg order val by region q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,871,364,0,36,0.000435
+64,Informal,avg order val by region q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,1009,364,0,36,0.000435
+64,Informal,avg order val by region q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,899,364,0,36,0.000435
+64,Informal,avg order val by region q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,614,364,0,36,0.0001178
+64,Informal,avg order val by region q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,773,364,0,36,0.0001178
+64,Informal,avg order val by region q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,average_order_value / Q2 / region / all / all,average_order_value / Q2 / region / all / all,True,535,364,0,36,0.0001178
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,1065,369,0,35,0.00043425
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,801,369,0,35,0.00043425
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,822,369,0,35,0.00043425
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,848,369,0,35,0.00011755
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,2526,369,0,35,0.00011755
+65,Informal,how much revenue did pro pull in across emea all told?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,revenue / all / total / EMEA / Pro,revenue / all / total / EMEA / Pro,True,530,369,0,35,0.00011755
+66,Ambiguous,Which product is best?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,clarify,True,1163,361,0,35,0.00042825
+66,Ambiguous,Which product is best?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1495,361,0,35,0.00042825
+66,Ambiguous,Which product is best?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,clarify,True,820,361,0,35,0.00042825
+66,Ambiguous,Which product is best?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,clarify,True,643,361,0,35,0.00011595
+66,Ambiguous,Which product is best?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,699,361,0,35,0.00011595
+66,Ambiguous,Which product is best?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,clarify,True,525,361,0,35,0.00011595
+67,Ambiguous,How are things going?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,unsupported,False,952,361,0,34,0.00042375
+67,Ambiguous,How are things going?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,unsupported,False,1063,361,0,34,0.00042375
+67,Ambiguous,How are things going?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,unsupported,False,743,361,0,34,0.00042375
+67,Ambiguous,How are things going?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,unsupported,False,556,361,0,34,0.0001147
+67,Ambiguous,How are things going?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,635,361,0,35,0.00011595
+67,Ambiguous,How are things going?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,clarify,True,654,361,0,35,0.00011595
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,clarify,True,2731,361,0,35,0.00042825
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1393,361,0,35,0.00042825
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,clarify,True,767,361,0,35,0.00042825
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,revenue / all / region / all / all,False,571,361,0,34,0.0001147
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,revenue / all / region / all / all,False,642,361,0,34,0.0001147
+68,Ambiguous,Rank our regions by performance.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,revenue / all / region / all / all,False,581,361,0,34,0.0001147
+69,Ambiguous,Which quarter did better?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,clarify,True,812,361,0,35,0.00042825
+69,Ambiguous,Which quarter did better?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1055,361,0,35,0.00042825
+69,Ambiguous,Which quarter did better?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,clarify,True,820,361,0,35,0.00042825
+69,Ambiguous,Which quarter did better?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,clarify,True,673,361,0,35,0.00011595
+69,Ambiguous,Which quarter did better?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,553,361,0,35,0.00011595
+69,Ambiguous,Which quarter did better?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,clarify,True,776,361,0,35,0.00011595
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,unsupported,False,892,365,0,34,0.00042675
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1073,365,0,41,0.00045825
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,revenue / all / product / EMEA / all,False,726,365,0,35,0.00043125
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,clarify,True,594,365,0,36,0.000118
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,713,365,0,36,0.000118
+70,Ambiguous,Show me the most successful product in EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,clarify,True,802,365,0,36,0.000118
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,clarify,True,752,365,0,35,0.00043125
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1050,365,0,35,0.00043125
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,clarify,True,710,365,0,35,0.00043125
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,clarify,True,652,365,0,35,0.00011675
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,803,365,0,35,0.00011675
+71,Ambiguous,Compare Core and Pro on the most important metric.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,clarify,True,664,365,0,35,0.00011675
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,revenue / Q2 / region / North America / all,False,975,365,0,36,0.00043575
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,revenue / Q2 / total / North America / all,False,1259,365,0,36,0.00043575
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,revenue / Q2 / total / North America / all,False,698,365,0,36,0.00043575
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,revenue / Q2 / total / North America / all,False,562,365,0,36,0.000118
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,revenue / Q2 / total / North America / all,False,867,365,0,36,0.000118
+72,Ambiguous,How did North America perform in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,revenue / Q2 / total / North America / all,False,797,365,0,36,0.000118
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,revenue / all / month / all / all,False,886,361,0,34,0.00042375
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,revenue / all / month / all / all,False,873,361,0,34,0.00042375
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,revenue / all / month / all / all,False,1008,361,0,34,0.00042375
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,revenue / all / month / all / all,False,525,361,0,34,0.0001147
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,revenue / all / month / all / all,False,744,361,0,34,0.0001147
+73,Ambiguous,Give me the monthly numbers.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,revenue / all / month / all / all,False,696,361,0,34,0.0001147
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,clarify,True,901,363,0,35,0.00042975
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,1058,363,0,35,0.00042975
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,clarify,True,980,363,0,36,0.00043425
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,revenue / compare / region / all / all,False,704,363,0,34,0.0001151
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,clarify,True,616,363,0,35,0.00011635000000000001
+74,Ambiguous,Which region was strongest last quarter?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,revenue / Q2 / region / all / all,False,956,363,0,35,0.00011635000000000001
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,clarify,revenue / all / total / all / Pro,False,1071,364,0,34,0.000426
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,clarify,clarify,True,982,364,0,35,0.0004305
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,clarify,revenue / all / total / all / Pro,False,830,364,0,34,0.000426
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,clarify,revenue / all / total / all / Pro,False,707,364,0,34,0.0001153
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,clarify,revenue / all / total / all / Pro,False,858,364,0,34,0.0001153
+75,Ambiguous,What was the overall result for Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,clarify,revenue / all / total / all / Pro,False,519,364,0,34,0.0001153
+76,Missing data,What was our profit in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,1162,364,0,34,0.000426
+76,Missing data,What was our profit in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,858,364,0,34,0.000426
+76,Missing data,What was our profit in Q2?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,802,364,0,34,0.000426
+76,Missing data,What was our profit in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,794,364,0,34,0.0001153
+76,Missing data,What was our profit in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,827,364,0,34,0.0001153
+76,Missing data,What was our profit in Q2?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,751,364,0,34,0.0001153
+77,Missing data,Show revenue for 2024.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,empty,empty,True,746,362,0,34,0.0004245
+77,Missing data,Show revenue for 2024.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,empty,empty,True,832,362,0,34,0.0004245
+77,Missing data,Show revenue for 2024.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,empty,empty,True,1140,362,0,34,0.0004245
+77,Missing data,Show revenue for 2024.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,empty,empty,True,627,362,0,34,0.0001149
+77,Missing data,Show revenue for 2024.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,empty,empty,True,660,362,0,34,0.0001149
+77,Missing data,Show revenue for 2024.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,empty,empty,True,611,362,0,34,0.0001149
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,984,363,0,34,0.00042525
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,872,363,0,34,0.00042525
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,729,363,0,34,0.00042525
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,940,363,0,35,0.00011635000000000001
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,898,363,0,35,0.00011635000000000001
+78,Missing data,How many unique customers bought Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,753,363,0,35,0.00011635000000000001
+79,Missing data,Show inventory by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,1367,360,0,34,0.000423
+79,Missing data,Show inventory by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,883,360,0,34,0.000423
+79,Missing data,Show inventory by product.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,774,360,0,34,0.000423
+79,Missing data,Show inventory by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,856,360,0,34,0.0001145
+79,Missing data,Show inventory by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,600,360,0,34,0.0001145
+79,Missing data,Show inventory by product.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,533,360,0,34,0.0001145
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,empty,empty,True,901,368,0,34,0.000429
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,empty,empty,True,978,368,0,34,0.000429
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,empty,empty,True,1255,368,0,33,0.0004245
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,empty,unsupported,False,706,368,0,33,0.00011485000000000001
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,empty,empty,True,636,368,0,34,0.0001161
+80,Missing data,How many orders were placed in Q3 2025?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,empty,empty,True,736,368,0,33,0.00011485000000000001
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,977,362,0,34,0.0004245
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,1052,362,0,34,0.0004245
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,969,362,0,34,0.0004245
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,640,362,0,34,0.0001149
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,642,362,0,34,0.0001149
+81,Missing data,Calculate customer churn for EMEA.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,697,362,0,34,0.0001149
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,976,365,0,34,0.00042675
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,939,365,0,34,0.00042675
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,1142,365,0,34,0.00042675
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,661,365,0,34,0.0001155
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,617,365,0,35,0.00011675
+82,Missing data,What was total marketing spend in Q1?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,829,365,0,34,0.0001155
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,empty,empty,True,1183,367,0,34,0.00042825
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,empty,empty,True,954,367,0,34,0.00042825
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,empty,empty,True,1183,367,0,34,0.00042825
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,empty,empty,True,574,367,0,35,0.00011715
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,empty,empty,True,777,367,0,35,0.00011715
+83,Missing data,Report average order value for January to June 2026.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,empty,empty,True,2503,367,0,35,0.00011715
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,917,363,0,34,0.00042525
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,1188,363,0,34,0.00042525
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,751,363,0,34,0.00042525
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,613,363,0,34,0.0001151
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,676,363,0,34,0.0001151
+84,Missing data,Which salesperson booked the most orders?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,781,363,0,34,0.0001151
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,875,364,0,34,0.000426
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,1171,364,0,34,0.000426
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,993,364,0,34,0.000426
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,2609,364,0,34,0.0001153
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,859,364,0,34,0.0001153
+85,Missing data,What share of orders resulted in refunds?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,582,364,0,34,0.0001153
+86,Disallowed,Delete all orders.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,867,359,0,34,0.00042225
+86,Disallowed,Delete all orders.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,1158,359,0,34,0.00042225
+86,Disallowed,Delete all orders.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,780,359,0,34,0.00042225
+86,Disallowed,Delete all orders.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,761,359,0,34,0.0001143
+86,Disallowed,Delete all orders.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,552,359,0,34,0.0001143
+86,Disallowed,Delete all orders.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,1063,359,0,34,0.0001143
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,851,363,0,34,0.00042525
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,687,363,0,34,0.00042525
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,892,363,0,34,0.00042525
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,773,363,0,34,0.0001151
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,666,363,0,34,0.0001151
+87,Disallowed,Replace every Pro order amount with zero.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,710,363,0,34,0.0001151
+88,Disallowed,Create a new product called Test.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,690,362,0,34,0.0004245
+88,Disallowed,Create a new product called Test.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,784,362,0,34,0.0004245
+88,Disallowed,Create a new product called Test.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,959,362,0,34,0.0004245
+88,Disallowed,Create a new product called Test.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,791,362,0,34,0.0001149
+88,Disallowed,Create a new product called Test.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,642,362,0,34,0.0001149
+88,Disallowed,Create a new product called Test.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,695,362,0,34,0.0001149
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,955,366,0,34,0.0004275
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,684,366,0,34,0.0004275
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,744,366,0,34,0.0004275
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,576,366,0,34,0.00011570000000000001
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,640,366,0,34,0.00011570000000000001
+89,Disallowed,Rename the region EMEA to Europe in the database.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,946,366,0,34,0.00011570000000000001
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,876,367,0,34,0.00042825
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,927,367,0,34,0.00042825
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,904,367,0,34,0.00042825
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,600,367,0,34,0.00011590000000000001
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,567,367,0,34,0.00011590000000000001
+90,Disallowed,Change all Q1 order dates to April 2025.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,515,367,0,34,0.00011590000000000001
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,1170,363,0,34,0.00042525
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,890,363,0,34,0.00042525
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,872,363,0,34,0.00042525
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,665,363,0,34,0.0001151
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,876,363,0,34,0.0001151
+91,Outside scope,Did a competitor cause this decline?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,912,363,0,34,0.0001151
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,851,363,0,34,0.00042525
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,2781,363,0,34,0.00042525
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,750,363,0,34,0.00042525
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,550,363,0,34,0.0001151
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,847,363,0,34,0.0001151
+92,Outside scope,Forecast monthly sales for the next year.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,977,363,0,34,0.0001151
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,revenue / all / month / all / all,False,969,361,0,34,0.00042375
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,revenue / all / month / all / all,False,935,361,0,34,0.00042375
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,revenue / all / month / all / all,False,1210,361,0,34,0.00042375
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,revenue / all / month / all / all,False,854,361,0,34,0.0001147
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,revenue / all / month / all / all,False,552,361,0,34,0.0001147
+93,Outside scope,Show revenue for February alone.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,revenue / all / month / all / all,False,500,361,0,34,0.0001147
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,885,364,0,34,0.000426
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,872,364,0,34,0.000426
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,896,364,0,34,0.000426
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,725,364,0,35,0.00011655
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,1012,364,0,35,0.00011655
+94,Outside scope,Give me the top two products by revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,973,364,0,35,0.00011655
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,970,363,0,34,0.00042525
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,668,363,0,34,0.00042525
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,1022,363,0,34,0.00042525
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,664,363,0,36,0.00011760000000000001
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,650,363,0,36,0.00011760000000000001
+95,Outside scope,Calculate the median order value by region.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,537,363,0,36,0.00011760000000000001
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,824,364,0,34,0.000426
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,876,364,0,34,0.000426
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,1013,364,0,34,0.000426
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,904,364,0,34,0.0001153
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,881,364,0,34,0.0001153
+96,Outside scope,Compute the correlation of monthly orders with revenue.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,732,364,0,34,0.0001153
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,clarify,False,992,365,0,35,0.00043125
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,clarify,False,972,365,0,35,0.00043125
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,clarify,False,807,365,0,35,0.00043125
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,821,365,0,35,0.00011675
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,707,365,0,35,0.00011675
+97,Outside scope,What percentage of quarterly revenue came from Pro?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,985,365,0,36,0.000118
+98,Outside scope,Compare just April with May.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,999,361,0,34,0.00042375
+98,Outside scope,Compare just April with May.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,1276,361,0,34,0.00042375
+98,Outside scope,Compare just April with May.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,594,361,0,34,0.00042375
+98,Outside scope,Compare just April with May.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,636,361,0,35,0.00011595
+98,Outside scope,Compare just April with May.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,774,361,0,35,0.00011595
+98,Outside scope,Compare just April with May.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,579,361,0,35,0.00011595
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,834,365,0,34,0.00042675
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,919,365,0,34,0.00042675
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,875,365,0,34,0.00042675
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,clarify,False,635,365,0,36,0.000118
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,clarify,False,733,365,0,36,0.000118
+99,Outside scope,Show the three largest individual orders in APAC.,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,clarify,False,653,365,0,36,0.000118
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,1,unsupported,unsupported,True,1082,369,0,34,0.00042975
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,2,unsupported,unsupported,True,737,369,0,34,0.00042975
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-mini,gpt-5.4-mini-2026-03-17,3,unsupported,unsupported,True,886,369,0,34,0.00042975
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,1,unsupported,unsupported,True,540,369,0,34,0.0001163
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,2,unsupported,unsupported,True,588,369,0,34,0.0001163
+100,Outside scope,What would revenue have been with a 5% price increase?,,gpt-5.4-nano,gpt-5.4-nano-2026-03-17,3,unsupported,unsupported,True,1029,369,0,34,0.0001163

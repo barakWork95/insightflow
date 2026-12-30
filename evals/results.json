@@ -1,0 +1,704 @@
+[
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 2540,
+    "input": 371,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00043125,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Total",
+        27696900,
+        26020700
+      ]
+    ],
+    "case": 1,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 2172,
+    "input": 371,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001167,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Total",
+        27696900,
+        26020700
+      ]
+    ],
+    "case": 1,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 899,
+    "input": 385,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001195,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "region",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "North America",
+        12133900,
+        12089300
+      ],
+      [
+        "EMEA",
+        9306100,
+        7589000
+      ],
+      [
+        "APAC",
+        6256900,
+        6342400
+      ]
+    ],
+    "case": 2,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 1016,
+    "input": 385,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00044175,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "region",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "North America",
+        12133900,
+        12089300
+      ],
+      [
+        "EMEA",
+        9306100,
+        7589000
+      ],
+      [
+        "APAC",
+        6256900,
+        6342400
+      ]
+    ],
+    "case": 2,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 961,
+    "input": 390,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00045,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "product",
+      "region": "EMEA",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Enterprise",
+        5546100,
+        5745600
+      ],
+      [
+        "Core",
+        1078000,
+        1038800
+      ],
+      [
+        "Pro",
+        2682000,
+        804600
+      ]
+    ],
+    "case": 3,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 561,
+    "input": 390,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00012175,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "compare",
+      "group": "product",
+      "region": "EMEA",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Enterprise",
+        5546100,
+        5745600
+      ],
+      [
+        "Core",
+        1078000,
+        1038800
+      ],
+      [
+        "Pro",
+        2682000,
+        804600
+      ]
+    ],
+    "case": 3,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 1476,
+    "input": 392,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00012090000000000001,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "orders",
+      "period": "compare",
+      "group": "product",
+      "region": "EMEA",
+      "product": "Pro"
+    },
+    "rows": [
+      [
+        "Pro",
+        180,
+        54
+      ]
+    ],
+    "case": 4,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 757,
+    "input": 392,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.000447,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "orders",
+      "period": "compare",
+      "group": "product",
+      "region": "EMEA",
+      "product": "Pro"
+    },
+    "rows": [
+      [
+        "Pro",
+        180,
+        54
+      ]
+    ],
+    "case": 4,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 860,
+    "input": 371,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00043125,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "all",
+      "group": "month",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "2025-01",
+        9456800
+      ],
+      [
+        "2025-02",
+        9192500
+      ],
+      [
+        "2025-03",
+        9047600
+      ],
+      [
+        "2025-04",
+        8801200
+      ],
+      [
+        "2025-05",
+        8556900
+      ],
+      [
+        "2025-06",
+        8662600
+      ]
+    ],
+    "case": 5,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 659,
+    "input": 371,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001167,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "all",
+      "group": "month",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "2025-01",
+        9456800
+      ],
+      [
+        "2025-02",
+        9192500
+      ],
+      [
+        "2025-03",
+        9047600
+      ],
+      [
+        "2025-04",
+        8801200
+      ],
+      [
+        "2025-05",
+        8556900
+      ],
+      [
+        "2025-06",
+        8662600
+      ]
+    ],
+    "case": 5,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 707,
+    "input": 369,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00011755,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "Q2",
+      "group": "product",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Enterprise",
+        17077200
+      ],
+      [
+        "Pro",
+        5915300
+      ],
+      [
+        "Core",
+        3028200
+      ]
+    ],
+    "case": 6,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 925,
+    "input": 369,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00043425,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "revenue",
+      "period": "Q2",
+      "group": "product",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Enterprise",
+        17077200
+      ],
+      [
+        "Pro",
+        5915300
+      ],
+      [
+        "Core",
+        3028200
+      ]
+    ],
+    "case": 6,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 687,
+    "input": 362,
+    "cached": 0,
+    "output": 33,
+    "usd": 0.00042,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "orders",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Total",
+        3024
+      ]
+    ],
+    "case": 7,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 705,
+    "input": 362,
+    "cached": 0,
+    "output": 33,
+    "usd": 0.00011365000000000001,
+    "passed": true,
+    "status": "ok",
+    "plan": {
+      "status": "ok",
+      "metric": "orders",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": [
+      [
+        "Total",
+        3024
+      ]
+    ],
+    "case": 7,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 802,
+    "input": 363,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001151,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 8,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 830,
+    "input": 363,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00042525,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 8,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 803,
+    "input": 364,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.000426,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 9,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 673,
+    "input": 364,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00011655,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "Q2",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 9,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 624,
+    "input": 361,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00011595,
+    "passed": true,
+    "status": "clarify",
+    "plan": {
+      "status": "clarify",
+      "metric": "revenue",
+      "period": "all",
+      "group": "product",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 10,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 1143,
+    "input": 361,
+    "cached": 0,
+    "output": 35,
+    "usd": 0.00042825,
+    "passed": true,
+    "status": "clarify",
+    "plan": {
+      "status": "clarify",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 10,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 788,
+    "input": 362,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0004245,
+    "passed": true,
+    "status": "empty",
+    "plan": {
+      "status": "empty",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 11,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 753,
+    "input": 362,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001149,
+    "passed": true,
+    "status": "empty",
+    "plan": {
+      "status": "empty",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 11,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "version": "gpt-5.4-nano-2026-03-17",
+    "ms": 550,
+    "input": 359,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.0001143,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 12,
+    "round": 1
+  },
+  {
+    "model": "gpt-5.4-mini",
+    "version": "gpt-5.4-mini-2026-03-17",
+    "ms": 1482,
+    "input": 359,
+    "cached": 0,
+    "output": 34,
+    "usd": 0.00042225,
+    "passed": true,
+    "status": "unsupported",
+    "plan": {
+      "status": "unsupported",
+      "metric": "revenue",
+      "period": "all",
+      "group": "total",
+      "region": "all",
+      "product": "all"
+    },
+    "rows": null,
+    "case": 12,
+    "round": 1
+  }
+]

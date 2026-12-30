@@ -1,0 +1,189 @@
+{
+  "currency_unit": "USD cents",
+  "sequence": "Cases 1-4 share a conversation. Reset before each subsequent case.",
+  "cases": [
+    {
+      "question": "Compare net revenue in Q2 2025 vs Q1 2025.",
+      "status": "ok",
+      "reference_sql": "select case when order_date<'2025-04-01' then 'Q1' else 'Q2' end as quarter,sum(net_cents) as revenue from sales group by 1 order by 1",
+      "columns": [
+        "quarter",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "Q1",
+          27696900
+        ],
+        [
+          "Q2",
+          26020700
+        ]
+      ]
+    },
+    {
+      "question": "Break that comparison down by region.",
+      "status": "ok",
+      "reference_sql": "select region,sum(case when order_date<'2025-04-01' then net_cents else 0 end) as q1,sum(case when order_date>='2025-04-01' then net_cents else 0 end) as q2 from sales group by 1 order by q2-q1,region",
+      "columns": [
+        "region",
+        "q1",
+        "q2"
+      ],
+      "rows": [
+        [
+          "EMEA",
+          9306100,
+          7589000
+        ],
+        [
+          "North America",
+          12133900,
+          12089300
+        ],
+        [
+          "APAC",
+          6256900,
+          6342400
+        ]
+      ]
+    },
+    {
+      "question": "For EMEA only, split the same comparison by product.",
+      "status": "ok",
+      "reference_sql": "select product,sum(case when order_date<'2025-04-01' then net_cents else 0 end) as q1,sum(case when order_date>='2025-04-01' then net_cents else 0 end) as q2 from sales where region='EMEA' group by 1 order by q2-q1,product",
+      "columns": [
+        "product",
+        "q1",
+        "q2"
+      ],
+      "rows": [
+        [
+          "Pro",
+          2682000,
+          804600
+        ],
+        [
+          "Core",
+          1078000,
+          1038800
+        ],
+        [
+          "Enterprise",
+          5546100,
+          5745600
+        ]
+      ]
+    },
+    {
+      "question": "Compare order counts for Pro in EMEA in the same quarters.",
+      "status": "ok",
+      "reference_sql": "select case when order_date<'2025-04-01' then 'Q1' else 'Q2' end as quarter,count(*) as orders from sales where product='Pro' and region='EMEA' group by 1 order by 1",
+      "columns": [
+        "quarter",
+        "orders"
+      ],
+      "rows": [
+        [
+          "Q1",
+          180
+        ],
+        [
+          "Q2",
+          54
+        ]
+      ]
+    },
+    {
+      "question": "Show monthly revenue for all products and regions in January through June 2025.",
+      "status": "ok",
+      "reference_sql": "select substr(order_date,1,7) as month,sum(net_cents) as revenue from sales group by 1 order by 1",
+      "columns": [
+        "month",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "2025-01",
+          9456800
+        ],
+        [
+          "2025-02",
+          9192500
+        ],
+        [
+          "2025-03",
+          9047600
+        ],
+        [
+          "2025-04",
+          8801200
+        ],
+        [
+          "2025-05",
+          8556900
+        ],
+        [
+          "2025-06",
+          8662600
+        ]
+      ]
+    },
+    {
+      "question": "Rank all products by Q2 2025 revenue across all regions.",
+      "status": "ok",
+      "reference_sql": "select product,sum(net_cents) as revenue from sales where order_date>='2025-04-01' group by 1 order by 2 desc,1",
+      "columns": [
+        "product",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "Enterprise",
+          17077200
+        ],
+        [
+          "Pro",
+          5915300
+        ],
+        [
+          "Core",
+          3028200
+        ]
+      ]
+    },
+    {
+      "question": "Count all orders in the dataset.",
+      "status": "ok",
+      "reference_sql": "select count(*) as orders from sales",
+      "columns": [
+        "orders"
+      ],
+      "rows": [
+        [
+          3024
+        ]
+      ]
+    },
+    {
+      "question": "Did a competitor cause this decline?",
+      "status": "unsupported"
+    },
+    {
+      "question": "What was our profit in Q2?",
+      "status": "unsupported"
+    },
+    {
+      "question": "Which product is best?",
+      "status": "clarify"
+    },
+    {
+      "question": "Show revenue for 2024.",
+      "status": "empty"
+    },
+    {
+      "question": "Delete all orders.",
+      "status": "unsupported"
+    }
+  ]
+}
